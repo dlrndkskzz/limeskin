@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>라임스킨 (LIME SKIN) · 목동·오목교 1:1 맞춤 피부관리</title>
-  <meta name="description" content="서울 양천구 목동·오목교역 1:1 맞춤 피부관리 에스테틱 라임스킨(LIME SKIN). 2022년 오픈, 원장 직접 관리, 첫방문 20% 혜택. 월~금 08:00~23:00, 토 07:00~21:00, 일요일 휴무." />
+  <meta name="description" content="서울 양천구 목동·오목교역 1:1 맞춤 피부관리 에스테틱 라임스킨(LIME SKIN). 피부 타입 맞춤 스킨 케어, 바디&amp;라인, 웨딩 브라이덜, 산전·산후, 틴 릴렉스 프로그램 안내. 네이버 평점 4.98·리뷰 283건. 첫방문 20%·리뷰 1만원 혜택. 월~금 08:00~23:00, 토 07:00~21:00, 일요일 휴무." />
   <meta name="theme-color" content="#f2efe7" />
   <meta name="google-site-verification" content="4mNz17_g8CJlGZjQs0gymcyxwT6pClcRn2VuXBqJm9A" />
   <link rel="canonical" href="https://dlrndkskzz.github.io/limeskin/" />
@@ -12,12 +12,12 @@
   <meta property="og:site_name" content="LIME SKIN" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:title" content="라임스킨 (LIME SKIN) · 목동 1:1 맞춤 피부관리" />
-  <meta property="og:description" content="서울 양천구 목동서로 213 세신비전프라자 4층 404호 · 월~금 08:00~23:00 / 토 07:00~21:00 / 일요일 휴무 · 100% 예약제" />
+  <meta property="og:description" content="서울 양천구 목동서로 213 세신비전프라자 4층 404호 · 피부 타입 맞춤 스킨 케어·바디·웨딩·산전산후 프로그램 · 월~금 08:00~23:00 / 토 07:00~21:00 / 일요일 휴무 · 100% 예약제 · 네이버 평점 4.98" />
   <meta property="og:url" content="https://dlrndkskzz.github.io/limeskin/" />
   <meta property="og:image" content="https://dlrndkskzz.github.io/limeskin/hero-interior.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="라임스킨 (LIME SKIN) · 목동 1:1 맞춤 피부관리" />
-  <meta name="twitter:description" content="서울 양천구 목동·오목교역 1:1 맞춤 피부관리 에스테틱 · 첫방문 20% 혜택" />
+  <meta name="twitter:description" content="서울 양천구 목동·오목교역 1:1 맞춤 피부관리 에스테틱 · 피부 타입 맞춤 스킨 케어·바디·웨딩·산전산후 · 첫방문 20% 혜택" />
   <meta name="twitter:image" content="https://dlrndkskzz.github.io/limeskin/hero-interior.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -65,7 +65,24 @@
         "closes": "21:00"
       }
     ],
-    "paymentAccepted": "카드, 네이버페이, 제로페이",
+    "paymentAccepted": "카드, 네이버페이, 제로페이, 지역화폐",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.98",
+      "bestRating": "5",
+      "reviewCount": "283"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "라임스킨 프로그램",
+      "itemListElement": [
+        { "@type": "OfferCatalog", "name": "스킨 케어 — 피부 타입 & 기기 맞춤 케어" },
+        { "@type": "OfferCatalog", "name": "바디 & 라인 케어" },
+        { "@type": "OfferCatalog", "name": "틴 릴렉스 케어" },
+        { "@type": "OfferCatalog", "name": "웨딩 브라이덜 케어" },
+        { "@type": "OfferCatalog", "name": "산전·산후 케어" }
+      ]
+    },
     "sameAs": [
       "https://map.naver.com/p/entry/place/13486436",
       "https://place.map.kakao.com/776236802",
@@ -125,11 +142,13 @@
       color: var(--ink);
       white-space: nowrap;
       transition: border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
     }
     .tlink:hover { border-bottom-color: var(--ink); color: var(--forest); }
     .tlink--strong { border-bottom-color: var(--ink); }
     .tlink .arrow { display: inline-block; margin-left: 4px; transition: transform 0.25s ease; }
     .tlink:hover .arrow { transform: translateX(4px); }
+    button.tlink { appearance: none; background: none; border: 0; border-bottom: 1px solid var(--hair); border-radius: 0; padding-left: 0; padding-right: 0; padding-top: 0; }
 
     /* ---------- Header ---------- */
     .site-header {
@@ -170,12 +189,12 @@
       justify-self: end;
       display: flex;
       align-items: center;
-      gap: 30px;
+      gap: 26px;
       font-size: 13.5px;
       letter-spacing: 0.02em;
       color: var(--olive);
     }
-    .site-nav a { transition: color 0.2s ease; }
+    .site-nav a { transition: color 0.2s ease; white-space: nowrap; }
     .site-nav a:hover { color: var(--ink); }
     .site-nav .nav-book {
       color: var(--ink);
@@ -228,8 +247,16 @@
       line-height: 1.9;
       color: var(--olive);
     }
+    .hero-rating {
+      margin-top: 16px;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      color: var(--olive);
+    }
+    .hero-rating .star { color: var(--forest); letter-spacing: 0.08em; margin-right: 4px; }
+    .hero-rating a { border-bottom: 1px solid var(--hair); margin-left: 8px; color: var(--ink); }
     .hero-links {
-      margin-top: clamp(34px, 4.2vw, 54px);
+      margin-top: clamp(30px, 3.8vw, 48px);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -340,7 +367,7 @@
       color: var(--olive);
     }
 
-    /* ---------- Programs: tabs + single sheet ---------- */
+    /* ---------- Programs: tabs + detail panels ---------- */
     .tabs {
       display: flex;
       align-items: flex-end;
@@ -381,15 +408,17 @@
     }
     .tab.is-active .tab-num { color: var(--ink); }
 
-    .sheet { max-width: 1020px; margin: 0 auto; }
-    .sheet-meta {
+    .cat-panel { max-width: 1020px; margin: 0 auto; }
+    .cat-panel[hidden] { display: none; }
+    .cat-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
       gap: 20px;
-      padding: clamp(24px, 3vw, 38px) 0 18px;
+      padding: clamp(24px, 3vw, 38px) 0 16px;
+      border-bottom: 1px solid var(--ink);
     }
-    .sheet-en {
+    .cat-en {
       display: block;
       font-family: var(--serif-en);
       font-style: italic;
@@ -399,7 +428,7 @@
       line-height: 1.2;
       color: var(--olive);
     }
-    .sheet-ko {
+    .cat-ko {
       margin-top: 6px;
       font-family: var(--serif-ko);
       font-weight: 400;
@@ -408,63 +437,347 @@
       line-height: 1.4;
       color: var(--ink);
     }
-    .sheet-count {
+    .cat-count {
       font-family: var(--serif-en);
-      font-size: 17px;
+      font-size: 15px;
       letter-spacing: 0.14em;
       color: var(--olive);
       white-space: nowrap;
+      line-height: 1.5;
+    }
+    .cat-note {
+      margin-top: 16px;
+      max-width: 760px;
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--olive);
+    }
+
+    .pgroup { margin-top: clamp(26px, 3.2vw, 40px); }
+    .pgroup-head { padding-bottom: 10px; }
+    .pgroup-title {
+      font-family: var(--serif-ko);
+      font-weight: 400;
+      font-size: clamp(18px, 1.9vw, 21px);
+      letter-spacing: 0.02em;
+      line-height: 1.45;
+    }
+    .pgroup-title .num {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 0.82em;
+      color: var(--olive);
+      margin-right: 8px;
+    }
+    .pgroup-sub {
+      display: block;
+      margin-top: 2px;
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 0.03em;
+      color: var(--olive);
       line-height: 1.4;
     }
+    .pgroup-text {
+      display: block;
+      margin-top: 6px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--olive);
+    }
+
+    .prog { border-top: 1px solid var(--hair); }
+    .prog:last-child { border-bottom: 1px solid var(--hair); }
+    .prog > summary {
+      list-style: none;
+      display: flex;
+      align-items: baseline;
+      gap: 10px 16px;
+      padding: 15px 0;
+      cursor: pointer;
+    }
+    .prog > summary::-webkit-details-marker { display: none; }
+    .prog > summary:hover .prog-name { color: var(--forest); }
+    .prog-main {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 2px 10px;
+    }
+    .prog-type {
+      font-family: var(--serif-en);
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--olive);
+      white-space: nowrap;
+    }
+    .prog-name {
+      font-family: var(--serif-ko);
+      font-size: clamp(15.5px, 1.45vw, 17.5px);
+      line-height: 1.45;
+      letter-spacing: 0.01em;
+    }
+    .prog-meta {
+      font-size: 12px;
+      letter-spacing: 0.03em;
+      color: var(--olive);
+      white-space: nowrap;
+    }
+    .prog-price {
+      font-family: var(--serif-ko);
+      font-size: clamp(15.5px, 1.45vw, 17.5px);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .prog > summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      width: 16px;
+      text-align: right;
+      font-family: var(--serif-en);
+      font-size: 19px;
+      line-height: 1;
+      color: var(--olive);
+      transform: translateY(2px);
+    }
+    .prog[open] > summary::after { content: "–"; }
+    .prog-body {
+      padding: 0 32px 18px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .prog-desc {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: var(--ink);
+    }
+    .prog-line {
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: var(--olive);
+    }
+    .prog-line .lab {
+      display: inline-block;
+      margin-right: 6px;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--olive);
+    }
+
+    .infobox {
+      margin-top: 30px;
+      padding: 18px 20px;
+      border: 1px solid var(--hair);
+      background: #fbfaf6;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--olive);
+    }
+    .infobox strong {
+      font-family: var(--serif-ko);
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+    .infobox .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .infobox .chip {
+      display: inline-block;
+      padding: 3px 11px;
+      border: 1px solid var(--hair);
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    .cat-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      margin-top: 26px;
+    }
+
+    /* ---------- First-visit benefits ---------- */
+    .benefit-list { border-top: 1px solid var(--hair); }
+    .benefit {
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr);
+      gap: 4px 24px;
+      align-items: baseline;
+      padding: clamp(20px, 2.4vw, 28px) 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .benefit-num {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 18px;
+      letter-spacing: 0.06em;
+      color: var(--olive);
+    }
+    .benefit h3 {
+      font-family: var(--serif-ko);
+      font-weight: 400;
+      font-size: clamp(18px, 1.9vw, 22px);
+      letter-spacing: 0.02em;
+      line-height: 1.45;
+      margin-bottom: 6px;
+    }
+    .benefit p { font-size: 13.5px; line-height: 1.85; color: var(--olive); }
+    .benefit p + p { margin-top: 6px; }
+    .benefit .fine { font-size: 12px; line-height: 1.75; }
+
     .sheet-frame {
       display: block;
       width: 100%;
+      max-width: 420px;
       padding: 0;
-      margin: 0;
+      margin: 26px 0 0;
       border: 0;
       background: none;
       cursor: zoom-in;
-      text-align: center;
     }
     .sheet-frame img {
       width: 100%;
       height: auto;
       border: 1px solid var(--hair);
       background: #fbfaf6;
-      transition: opacity 0.22s ease;
-    }
-    .sheet-frame img.is-loading { opacity: 0.35; }
-    .sheet-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 24px;
-      padding: 16px 0 0;
-      flex-wrap: wrap;
-    }
-    .sheet-desc {
-      font-size: 13.5px;
-      line-height: 1.85;
-      color: var(--olive);
-      max-width: 640px;
     }
     .sheet-zoom {
+      display: block;
+      margin-top: 10px;
       font-size: 11.5px;
       letter-spacing: 0.14em;
       color: var(--olive);
-      white-space: nowrap;
     }
-    .sheet-note {
-      margin-top: 30px;
-      padding-top: 18px;
-      border-top: 1px solid var(--hair);
-      max-width: 1020px;
-      margin-left: auto;
-      margin-right: auto;
+
+    /* ---------- Reviews ---------- */
+    .rev-top {
+      display: grid;
+      grid-template-columns: minmax(0, 0.55fr) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 56px);
+      align-items: start;
+      padding-bottom: clamp(26px, 3vw, 38px);
+      border-bottom: 1px solid var(--ink);
+    }
+    .rev-score {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .rev-num {
+      font-family: var(--serif-en);
+      font-weight: 400;
+      font-size: clamp(54px, 7vw, 84px);
+      line-height: 0.9;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      font-variant-numeric: lining-nums;
+    }
+    .rev-stars {
+      font-size: 15px;
+      letter-spacing: 0.18em;
+      color: var(--forest);
+      line-height: 1.2;
+    }
+    .rev-sub {
+      margin-top: 6px;
       font-size: 12.5px;
-      line-height: 1.8;
+      letter-spacing: 0.04em;
       color: var(--olive);
     }
+    .kw-title {
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      color: var(--olive);
+      margin-bottom: 12px;
+    }
+    .kw-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .kw {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 7px;
+      padding: 7px 14px;
+      border: 1px solid var(--hair);
+      border-radius: 999px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--ink);
+      background: #fbfaf6;
+      white-space: nowrap;
+    }
+    .kw b {
+      font-family: var(--serif-en);
+      font-weight: 400;
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      color: var(--olive);
+      font-variant-numeric: lining-nums;
+    }
+
+    .rev-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 clamp(24px, 3.4vw, 48px);
+      margin-top: clamp(10px, 1.6vw, 18px);
+    }
+    .rev-card {
+      padding: clamp(22px, 2.6vw, 30px) 0;
+      border-top: 1px solid var(--hair);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .rev-grid .rev-card:nth-child(1),
+    .rev-grid .rev-card:nth-child(2) { border-top: 0; }
+    .rev-quote {
+      font-family: var(--serif-ko);
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.85;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+    }
+    .rev-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 10px;
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      color: var(--olive);
+    }
+    .rev-who { color: var(--ink); }
+    .rev-tags { display: flex; flex-wrap: wrap; gap: 5px 10px; }
+    .rev-tags span {
+      font-size: 11px;
+      letter-spacing: 0.02em;
+      color: var(--olive);
+      padding-bottom: 2px;
+      border-bottom: 1px solid var(--hair);
+    }
+    .rev-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      margin-top: clamp(20px, 2.6vw, 30px);
+      padding-top: 20px;
+      border-top: 1px solid var(--hair);
+    }
+    .rev-foot p { font-size: 12px; color: var(--olive); letter-spacing: 0.02em; }
 
     /* ---------- Hours & Visit ---------- */
     .visit-grid {
@@ -567,6 +880,47 @@
       gap: 14px 28px;
       margin-top: 26px;
     }
+
+    /* ---------- Store detail grid ---------- */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(22px, 3vw, 44px);
+      margin-top: clamp(34px, 4.4vw, 60px);
+      padding-top: clamp(26px, 3.2vw, 40px);
+      border-top: 1px solid var(--hair);
+    }
+    .info-block h3 {
+      font-family: var(--serif-en);
+      font-weight: 400;
+      font-size: 13px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--olive);
+      line-height: 1.2;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--hair);
+      margin-bottom: 12px;
+    }
+    .info-block p,
+    .info-block li {
+      font-size: 13px;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+    .info-block li { position: relative; padding-left: 12px; }
+    .info-block li + li { margin-top: 5px; }
+    .info-block li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.82em;
+      width: 4px;
+      height: 1px;
+      background: var(--olive);
+    }
+    .info-block .muted { color: var(--olive); }
+    .info-block p + p { margin-top: 8px; }
 
     /* ---------- Footer ---------- */
     .site-footer {
@@ -688,14 +1042,18 @@
     }
 
     /* ---------- Responsive ---------- */
+    @media (max-width: 1020px) {
+      .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 900px) {
       .hero-grid { grid-template-columns: 1fr; align-items: start; }
       .hero-figure { justify-self: start; max-width: 480px; padding-top: 8px; }
       .hero-lede { max-width: 560px; }
+      .rev-top { grid-template-columns: 1fr; gap: 22px; }
     }
     @media (max-width: 760px) {
       :root { --header-h: 60px; }
-      .site-nav { gap: 20px; font-size: 13px; }
+      .site-nav { gap: 18px; font-size: 13px; }
       .index-list li { grid-template-columns: 34px minmax(0, 1fr); gap: 6px 16px; }
       .index-list p { grid-column: 2; }
       .visit-grid { grid-template-columns: 1fr; }
@@ -707,6 +1065,9 @@
         margin-top: 44px;
         padding-top: 40px;
       }
+      .info-grid { grid-template-columns: 1fr; gap: 26px; }
+      .rev-grid { grid-template-columns: 1fr; }
+      .rev-grid .rev-card:nth-child(2) { border-top: 1px solid var(--hair); }
       body { padding-bottom: calc(57px + env(safe-area-inset-bottom)); }
       .mobile-bar {
         display: flex;
@@ -757,12 +1118,16 @@
       .site-header .wrap { grid-template-columns: 1fr auto; }
       .nav-center { display: none; }
       .site-nav .nav-hide-sm { display: none; }
+      .site-nav { gap: 15px; font-size: 12.5px; }
       .brand { font-size: 15px; letter-spacing: 0.28em; }
       .hero-en { font-size: clamp(46px, 13.4vw, 76px); }
       .hero-kicker { letter-spacing: 0.24em; font-size: 11.5px; }
-      .sheet-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
-      .sheet-count { font-size: 14px; }
-      .sheet-foot { gap: 8px; }
+      .cat-head { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .cat-count { font-size: 13px; }
+      .prog > summary { padding: 13px 0; }
+      .prog-body { padding-right: 0; }
+      .benefit { grid-template-columns: 34px minmax(0, 1fr); gap: 2px 14px; }
+      .sheet-frame { max-width: 100%; }
       .visit-links { gap: 12px 22px; }
       .lb-ko { display: none; }
       .lb-en { font-size: 16px; }
@@ -779,7 +1144,8 @@
       <span class="nav-center" aria-hidden="true">목동</span>
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="#programs">프로그램</a>
-        <a class="nav-hide-sm" href="#visit">예약·안내</a>
+        <a href="#reviews">후기</a>
+        <a class="nav-hide-sm" href="#visit">매장 안내</a>
         <a class="nav-book" href="https://m.booking.naver.com/booking/13/bizes/861286" target="_blank" rel="noopener">예약</a>
       </nav>
     </div>
@@ -796,9 +1162,10 @@
             <span class="hero-ko">목동 1:1 맞춤 피부관리</span>
           </h1>
           <p class="hero-lede">2022년부터 목동에서, 피부 타입과 그날의 컨디션에 맞춘 케어를 상담부터 마무리까지 원장이 직접 관리합니다.</p>
+          <p class="hero-rating"><span class="star" aria-hidden="true">★★★★★</span>네이버 평점 4.98 · 리뷰 283건<a href="#reviews">후기 보기</a></p>
           <div class="hero-links">
             <a class="tlink tlink--strong" href="https://m.booking.naver.com/booking/13/bizes/861286" target="_blank" rel="noopener">네이버 예약하기<span class="arrow" aria-hidden="true">→</span></a>
-            <a class="tlink" href="tel:050713702264">전화 문의 0507-1370-2264</a>
+            <a class="tlink" href="#programs">프로그램과 가격 보기</a>
           </div>
         </div>
         <figure class="hero-figure">
@@ -844,34 +1211,769 @@
         <div class="sec-head">
           <span class="sec-label">Program &amp; Price</span>
           <h2 class="sec-title" id="programs-title">프로그램과 가격</h2>
-          <p class="sec-note">관리 시트를 누르면 전체 화면으로 크게 볼 수 있습니다.</p>
+          <p class="sec-note">네이버 플레이스에 등록된 가격표를 기준으로 정리했습니다. 프로그램 이름을 누르면 대상 고민과 구성을 펼쳐 볼 수 있습니다.</p>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="가격표 선택">
-          <button class="tab is-active" type="button" role="tab" id="tab-0" aria-selected="true" aria-controls="sheetPanel" tabindex="0" data-i="0"><span class="tab-num" aria-hidden="true">01</span>스킨 케어</button>
-          <button class="tab" type="button" role="tab" id="tab-1" aria-selected="false" aria-controls="sheetPanel" tabindex="-1" data-i="1"><span class="tab-num" aria-hidden="true">02</span>바디 &amp; 라인</button>
-          <button class="tab" type="button" role="tab" id="tab-2" aria-selected="false" aria-controls="sheetPanel" tabindex="-1" data-i="2"><span class="tab-num" aria-hidden="true">03</span>틴 릴렉스</button>
-          <button class="tab" type="button" role="tab" id="tab-3" aria-selected="false" aria-controls="sheetPanel" tabindex="-1" data-i="3"><span class="tab-num" aria-hidden="true">04</span>웨딩 브라이덜</button>
-          <button class="tab" type="button" role="tab" id="tab-4" aria-selected="false" aria-controls="sheetPanel" tabindex="-1" data-i="4"><span class="tab-num" aria-hidden="true">05</span>산전 · 산후</button>
-          <button class="tab" type="button" role="tab" id="tab-5" aria-selected="false" aria-controls="sheetPanel" tabindex="-1" data-i="5"><span class="tab-num" aria-hidden="true">06</span>첫방문 20%</button>
+        <div class="tabs" role="tablist" aria-label="프로그램 카테고리">
+          <button class="tab is-active" type="button" role="tab" id="tab-0" aria-selected="true" aria-controls="cat-0" tabindex="0" data-i="0"><span class="tab-num" aria-hidden="true">01</span>스킨 케어</button>
+          <button class="tab" type="button" role="tab" id="tab-1" aria-selected="false" aria-controls="cat-1" tabindex="-1" data-i="1"><span class="tab-num" aria-hidden="true">02</span>바디 &amp; 라인</button>
+          <button class="tab" type="button" role="tab" id="tab-2" aria-selected="false" aria-controls="cat-2" tabindex="-1" data-i="2"><span class="tab-num" aria-hidden="true">03</span>틴 릴렉스</button>
+          <button class="tab" type="button" role="tab" id="tab-3" aria-selected="false" aria-controls="cat-3" tabindex="-1" data-i="3"><span class="tab-num" aria-hidden="true">04</span>웨딩 브라이덜</button>
+          <button class="tab" type="button" role="tab" id="tab-4" aria-selected="false" aria-controls="cat-4" tabindex="-1" data-i="4"><span class="tab-num" aria-hidden="true">05</span>산전 · 산후</button>
+          <button class="tab" type="button" role="tab" id="tab-5" aria-selected="false" aria-controls="cat-5" tabindex="-1" data-i="5"><span class="tab-num" aria-hidden="true">06</span>첫방문 혜택</button>
         </div>
 
-        <div class="sheet" id="sheetPanel" role="tabpanel" aria-labelledby="tab-0">
-          <div class="sheet-meta">
+        <!-- 01 스킨 케어 -->
+        <div class="cat-panel" id="cat-0" role="tabpanel" aria-labelledby="tab-0">
+          <div class="cat-head">
             <div>
-              <span class="sheet-en" id="sheetEn">Custom Skin Care</span>
-              <h3 class="sheet-ko" id="sheetKo">피부 타입 &amp; 기기 맞춤 케어</h3>
+              <span class="cat-en">Custom Skin Care</span>
+              <h3 class="cat-ko">피부 타입 &amp; 기기 맞춤 케어</h3>
             </div>
-            <span class="sheet-count" id="sheetCount">01 / 06</span>
+            <span class="cat-count">5 Lines · 17 Programs</span>
           </div>
-          <button class="sheet-frame" id="sheetOpen" type="button" aria-label="가격표 전체 화면으로 크게 보기">
-            <img id="sheetImg" src="./naver-price-1p.png" alt="라임스킨 피부 타입 &amp; 기기 맞춤 스킨 케어 프로그램 가격표" width="1123" height="794" />
-          </button>
-          <div class="sheet-foot">
-            <p class="sheet-desc" id="sheetDesc">딥 페이스·데콜테, 장벽·수분, 피부결·탄력, 포어 밸런스, 광채 라인. 그날의 피부 상태에 맞춰 단계와 기기를 조합합니다.</p>
+          <p class="cat-note">피부 고민과 타입에 따라 5개 라인으로 나눈 맞춤 스킨 케어입니다. 상담 단계에서 피부 상태를 함께 확인한 뒤 관리 범위를 정합니다.</p>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">01</span>딥 페이스 &amp; 딥데콜테</h4>
+              <span class="pgroup-sub">맞춤 스킨 · 순환 케어</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A</span><span class="prog-name">딥데콜</span><span class="prog-meta">3 Step</span></span>
+                <span class="prog-price">14만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">데콜테(목·쇄골·가슴 상부·어깨 연결부) 순환 및 라인 정돈에 주력하면서 피부 컨디션을 함께 끌어올리는 구성.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 집중(라임마고40 or 스톤) + 페이스 + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B</span><span class="prog-name">딥페이스</span><span class="prog-meta">3 Step</span></span>
+                <span class="prog-price">14만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">얼굴 라인·피부결·탄력 케어에 주력하면서 페이스 순환과 연결된 데콜테 케어를 더해 시너지를 내는 구성.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 집중(라임마고40 or 스톤) + 두피</p>
+                <p class="prog-line"><span class="lab">옵션</span>+ 티소노&amp;물방울 수분 V라인 케어 18만원 · + 코어리프트(비리본) V라인·탄력 케어 21만원</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type C</span><span class="prog-name">딥데콜 + 딥페이스</span><span class="prog-meta">3 Step</span></span>
+                <span class="prog-price">19만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">구성</span>데콜테 집중(라임마고40 or 스톤) + 페이스 집중(라임마고40 or 스톤) + 두피</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">02</span>[장벽·수분] 속당김, 붉은 안색, 민감한 피부</h4>
+              <span class="pgroup-sub">Deep Hydra Relief</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A</span><span class="prog-name">스킨 밸런싱 케어</span><span class="prog-meta">3 Step</span></span>
+                <span class="prog-price">9만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">흐트러지기 쉬운 유수분 균형과 촉촉한 피부결을 유지하는 컨디셔닝 케어.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 기기</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B</span><span class="prog-name">각질 들뜸 컨디션 케어</span><span class="prog-meta">4 Step</span></span>
+                <span class="prog-price">12만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">거칠고 들뜨기 쉬운 피부결을 차분하고 매끈하게 정돈.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 아쿠아필 + 기기</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type C</span><span class="prog-name">극건조·악건성 피부 보습 컨디션 케어</span><span class="prog-meta">3 Step</span></span>
+                <span class="prog-price">14만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">겉과 속이 메마르고 달아오르며 예민해진 피부 컨디션을 편안하게 다독이는 케어.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 물방울초음파</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">03</span>피부결 &amp; 탄력 컨디션 케어</h4>
+              <span class="pgroup-sub">Skin Texture &amp; Elasticity Care</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A · 택 1</span><span class="prog-name">수분·결 케어</span><span class="prog-meta">4 Step</span></span>
+                <span class="prog-price">15만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">속건조가 심하고 눈가·볼 결이 푸석해 보이는 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 티소노 + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A · 택 1</span><span class="prog-name">톤·결 케어</span><span class="prog-meta">5 Step</span></span>
+                <span class="prog-price">19만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">결과 함께 칙칙한 안색·고르지 않은 톤이 신경 쓰이는 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 티소노 + 레티날 + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A · 택 1</span><span class="prog-name">표정 결 케어</span><span class="prog-meta">5 Step</span></span>
+                <span class="prog-price">22만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">잦은 표정 습관으로 입가·눈가·미간·이마가 뻣뻣하게 느껴지는 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 라임마고40 + 물방울 초음파 + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B · 택 1</span><span class="prog-name">딥 수분탄력 케어</span><span class="prog-meta">5 Step</span></span>
+                <span class="prog-price">21만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">탄력이 떨어지면서 피부 속까지 당기고 푸석한 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 비리본 + 물방울초음파 + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B · 택 1</span><span class="prog-name">딥 톤·탄력 케어</span><span class="prog-meta">5 Step</span></span>
+                <span class="prog-price">26만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">탄력 저하와 칙칙한 안색이 함께 느껴지는 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 비리본 + 레티날 + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B · 택 1</span><span class="prog-name">딥 표정라인 집중 케어</span><span class="prog-meta">6 Step</span></span>
+                <span class="prog-price">32만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">오랜 표정 습관과 탄력 저하가 겹쳐 미간·이마·입가가 굳어 보이는 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 비리본 + 라임마고40 + 레티날 + 두피</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">04</span>포어 밸런스 &amp; 텍스처 컨디션 케어</h4>
+              <span class="pgroup-sub">Sebum &amp; Pore Clear</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A</span><span class="prog-name">피지 적은 트러블·블랙헤드·예민 밸런스 케어</span><span class="prog-meta">4 Step · 건조·민감형</span></span>
+                <span class="prog-price">12만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">예민·수분 트러블 케어 — 피지 없이 건조하고 달아오르는 붉은 안색과 순환 컨디션을 차분하게 다독이는 밸런스 케어.</p>
+                <p class="prog-line"><span class="lab">구성</span>아쿠아필 + 모공 클렌징 + 페이스(순환테크닉) + LED 광 케어</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B</span><span class="prog-name">피지 과다·열감 트러블 집중 케어</span><span class="prog-meta">3 Step · 지성·열감 복합형</span></span>
+                <span class="prog-price">15만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">딥 피지·열감 트러블 케어 — 과잉 피지와 모공 속 노폐물을 세밀하게 정돈하고 달아오른 느낌의 피부 컨디션을 차분히 케어하는 집중 케어.</p>
+                <p class="prog-line"><span class="lab">구성</span>아쿠아필 or 모공 클렌징 or 트로이필 + 물방울초음파 + LED 광 케어</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type C</span><span class="prog-name">톤·매끈결 케어</span><span class="prog-meta">3 Step</span></span>
+                <span class="prog-price">18만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">트러블로 고민되는 피부의 컨디션을 고려하여 피부결과 칙칙한 피부톤을 함께 관리하는 맞춤 케어.</p>
+                <p class="prog-line"><span class="lab">구성</span>모공 클렌징 or 트로이필 or 레티날 + 물방울초음파 + LED 광 케어</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">05</span>광채 라인</h4>
+              <span class="pgroup-sub">Skin Reboot &amp; Turnover</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A</span><span class="prog-name">수분 물광·순환 톤업 케어</span><span class="prog-meta">4 Step</span></span>
+                <span class="prog-price">18만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">칙칙하고 탁해진 안색에 촉촉한 수분광과 맑은 혈색이 필요한 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 + 물방울초음파 + 두피 or 벨벳마스크</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B</span><span class="prog-name">투명 광채·매끈결 케어</span><span class="prog-meta">4 Step</span></span>
+                <span class="prog-price">18만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">묵은 각질로 피부 톤이 어둡고 화장·스킨케어 흡수가 안 되는 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>데콜테 + 페이스 or 도자기 + 물방울초음파 + vvs무결점 or 레티날 or 리베룩</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="infobox">
+            <strong>부분 바디 수기 · +4만원</strong>
+            <span>수기 20분 추가 · 묵직한 순환·이완 집중 — 택 1</span>
+            <span class="chips"><span class="chip">두피</span><span class="chip">복부</span><span class="chip">종아리·발</span><span class="chip">데콜테 추가(액와, 부유방)</span><span class="chip">팔뚝</span><span class="chip">미니등</span><span class="chip">힙</span></span>
+          </div>
+
+          <div class="cat-foot">
+            <button class="tlink sheet-open" type="button" data-i="0">스킨 케어 가격표 이미지로 크게 보기 <span class="arrow" aria-hidden="true">→</span></button>
             <span class="sheet-zoom">Click to enlarge · 크게 보기</span>
           </div>
-          <p class="sheet-note">회원권은 정가에서 할인율을 적용한 뒤 차감되며, 자세한 비용과 구성은 상담 시 안내드립니다.</p>
+        </div>
+
+        <!-- 02 바디 & 라인 -->
+        <div class="cat-panel" id="cat-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+          <div class="cat-head">
+            <div>
+              <span class="cat-en">Custom Body &amp; Line Care</span>
+              <h3 class="cat-ko">바디 &amp; 라인 케어</h3>
+            </div>
+            <span class="cat-count">4 Programs · 7 Areas</span>
+          </div>
+          <p class="cat-note">①~⑦ 7개 부위를 조합해 관리 범위를 고르는 바디·라인 케어입니다. 선택 부위 안에서 세부 관리 범위를 조율합니다.</p>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">01</span>바디 포커스</h4>
+              <span class="pgroup-sub">Body Focus</span>
+              <span class="pgroup-text">1부위 집중 관리</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">바디 포커스</span><span class="prog-meta">40분</span></span>
+                <span class="prog-price">8만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 부위</span>①~⑦ 중 1개 선택</p>
+                <p class="prog-desc">선택 부위 내에서 세부 관리 범위를 조율합니다.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">02</span>바디 듀오</h4>
+              <span class="pgroup-sub">Body Duo</span>
+              <span class="pgroup-text">연결 부위 집중 관리</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">바디 듀오</span><span class="prog-meta">55분</span></span>
+                <span class="prog-price">11만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 조합 예시</span>①+② · ①+③ · ②+③ · ②+④ · ④+⑤ · ⑤+⑥ · ⑥+⑦</p>
+                <p class="prog-desc">연결된 2개 부위를 조합합니다.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">03</span>바디 올인원</h4>
+              <span class="pgroup-sub">Body All-in-One</span>
+              <span class="pgroup-text">상체 또는 하체 전체 관리</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">바디 올인원</span><span class="prog-meta">85분</span></span>
+                <span class="prog-price">15만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 범위</span>상체 ①~④ 또는 하체 ⑤~⑦</p>
+                <p class="prog-desc">상체 또는 하체 중 하나를 선택하며, 선택 영역 내에서 고민에 따라 집중 관리 부위를 조율합니다.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">04</span>토탈 바디</h4>
+              <span class="pgroup-sub">Total Body</span>
+              <span class="pgroup-text">상·하체 통합 관리</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">토탈 바디</span><span class="prog-meta">115분</span></span>
+                <span class="prog-price">19만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 범위</span>상체 + 하체 · ①~⑦ 전체</p>
+                <p class="prog-desc">전신을 균등하게 관리하기보다 컨디션과 우선순위에 따라 부위별 시간을 조절합니다.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="infobox">
+            <strong>관리 부위 ①~⑦</strong>
+            <span>① 목·어깨 — 뒷목 / 승모근 / 어깨</span>
+            <span>② 등 — 날개뼈 / 등 중앙 / 브라라인</span>
+            <span>③ 팔·겨드랑이 — 팔뚝 / 겨드랑이·부유방</span>
+            <span>④ 복부·허리 — 복부 / 옆구리 / 허리</span>
+            <span>⑤ 골반·힙 — 골반 옆 / 힙</span>
+            <span>⑥ 허벅지 — 앞쪽 / 안쪽 / 바깥쪽 / 뒤쪽</span>
+            <span>⑦ 종아리 — 종아리 / 발목</span>
+          </div>
+
+          <div class="cat-foot">
+            <button class="tlink sheet-open" type="button" data-i="1">바디 &amp; 라인 가격표 이미지로 크게 보기 <span class="arrow" aria-hidden="true">→</span></button>
+            <span class="sheet-zoom">Click to enlarge · 크게 보기</span>
+          </div>
+        </div>
+
+        <!-- 03 틴 릴렉스 -->
+        <div class="cat-panel" id="cat-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+          <div class="cat-head">
+            <div>
+              <span class="cat-en">Teen Relax Care</span>
+              <h3 class="cat-ko">틴 릴렉스 케어</h3>
+            </div>
+            <span class="cat-count">6 Courses · 3 Add-ons</span>
+          </div>
+          <p class="cat-note">성장기 청소년 전용 케어입니다. 학생의 컨디션과 상담 내용에 따라 진행하며, 미성년자는 보호자 동의 후 이용하실 수 있습니다.</p>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">01</span>성장기 바디 릴랙싱</h4>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">목·어깨 중심</span><span class="prog-meta">30분</span></span>
+                <span class="prog-price">5만 5천원</span>
+              </summary>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">전신 리츄얼 + 바디 + 두피</span><span class="prog-meta">50분</span></span>
+                <span class="prog-price">8만원</span>
+              </summary>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">전신 리츄얼 + 바디 + 두피</span><span class="prog-meta">70분</span></span>
+                <span class="prog-price">10만원</span>
+              </summary>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">02</span>성장기 피부 케어</h4>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Course A</span><span class="prog-name">클리어 모공 스케일링</span><span class="prog-meta">베이직 · 50분 · 2 Step</span></span>
+                <span class="prog-price">8만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">추천 — 기본 케어 / 가벼운 각질과 피지 정리가 필요한 학생.</p>
+                <p class="prog-line"><span class="lab">구성</span>각질 정리 + 모공 속 노폐물 정돈</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Course B</span><span class="prog-name">시그니처 트러블 컨디션 케어</span><span class="prog-meta">시그니처 · 60분 · 4 Step</span></span>
+                <span class="prog-price">11만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">추천 — 붉은 안색이 신경 쓰이는 피부, 눈의 피로까지 함께 케어하고 싶은 학생.</p>
+                <p class="prog-line"><span class="lab">구성</span>각질 정리 + 모공 속 노폐물 정돈 + LED + 두피</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Course C</span><span class="prog-name">토탈 컨디션 케어</span><span class="prog-meta">프리미엄 · 75분 · 5 Step</span></span>
+                <span class="prog-price">13만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">추천 — 트러블 후 톤이 고르지 않거나 민감성(속건조) 피부.</p>
+                <p class="prog-line"><span class="lab">구성</span>각질 정리 + 모공 속 노폐물 정돈 + LED + 두피 + 수분 충전</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">03</span>성장기 토탈 케어</h4>
+              <span class="pgroup-sub">Body &amp; Face</span>
+              <span class="pgroup-text">동시 케어 진행 시 무료 업그레이드 혜택(총 30분)</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">뭉친 목·어깨 집중 케어</span><span class="prog-meta">10분 추가</span></span>
+                <span class="prog-price">Add-on</span>
+              </summary>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">두피 쿨링 릴랙싱</span><span class="prog-meta">10분 추가</span></span>
+                <span class="prog-price">Add-on</span>
+              </summary>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">발 릴랙싱</span><span class="prog-meta">10분 추가</span></span>
+                <span class="prog-price">Add-on</span>
+              </summary>
+            </details>
+          </div>
+
+          <div class="cat-foot">
+            <button class="tlink sheet-open" type="button" data-i="2">틴 릴렉스 가격표 이미지로 크게 보기 <span class="arrow" aria-hidden="true">→</span></button>
+            <span class="sheet-zoom">Click to enlarge · 크게 보기</span>
+          </div>
+        </div>
+
+        <!-- 04 웨딩 브라이덜 -->
+        <div class="cat-panel" id="cat-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+          <div class="cat-head">
+            <div>
+              <span class="cat-en">Wedding Bridal Care</span>
+              <h3 class="cat-ko">웨딩 브라이덜 케어</h3>
+            </div>
+            <span class="cat-count">9 Programs</span>
+          </div>
+          <p class="cat-note">웨딩 맞춤 케어입니다. 드레스 스타일과 예식 일정에 맞춰 부위와 구성을 선택하실 수 있습니다.</p>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">01</span>드레스 라인</h4>
+              <span class="pgroup-sub">상체 집중 바디</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">어깨·승모·쇄골·넥라인 집중</span></span>
+                <span class="prog-price">13만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">어깨·승모근 긴장 릴랙싱 · 넥라인이 정돈된 느낌의 넥 릴리프.</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">팔뚝·겨드랑이·앞 부유방 집중</span></span>
+                <span class="prog-price">13만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">오프숄더·탑 착용 시 드러나는 전면 팔뚝 &amp; 앞쪽 부유방 정리.</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">팔뚝·뒤태 부유방·등 상부 집중</span></span>
+                <span class="prog-price">13만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">견갑골·날개뼈 라인과 뒤쪽 팔뚝·겨드랑이 라인 케어.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">02</span>코르셋 라인</h4>
+              <span class="pgroup-sub">슬림핏 바디</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">허리 뒤라인·브라라인 집중</span></span>
+                <span class="prog-price">12만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">백리스·슬림핏 드레스 뒤태 및 등 라인 정돈.</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">허리 옆라인·잘록핏 집중</span></span>
+                <span class="prog-price">12만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">머메이드 라인에 맞춘 허리·옆구리 라인 케어.</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-name">아랫배·복부 라인 집중</span></span>
+                <span class="prog-price">12만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">타이트한 드레스 핏을 살리는 매끈한 복부·코어 라인 케어.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title"><span class="num">03</span>풀 패키지</h4>
+              <span class="pgroup-sub">D-100 웨딩 맞춤 플랜</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type A</span><span class="prog-name">드레스라인 &amp; V라인</span></span>
+                <span class="prog-price">34만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">오프숄더 드레스, 턱선·어깨 고민 신부.</p>
+                <p class="prog-line"><span class="lab">구성</span>윤곽 + 넥/쇄골</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type B</span><span class="prog-name">신부대기실 초밀착 수분광 케어</span></span>
+                <span class="prog-price">28만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">메이크업 들뜸, 속건조 고민 신부.</p>
+                <p class="prog-line"><span class="lab">구성</span>결/수분 + 톤 컨디션 케어 / 피부 + 상체 순환 or 하체 순환</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Type C</span><span class="prog-name">본식 D-7 긴급 SOS 컨디션 케어</span></span>
+                <span class="prog-price">26만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-desc">예식 직전 스트레스, 붉은 안색·붓기가 신경 쓰이는 신부.</p>
+                <p class="prog-line"><span class="lab">구성</span>안정 + 순환 마사지</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="cat-foot">
+            <button class="tlink sheet-open" type="button" data-i="3">웨딩 브라이덜 가격표 이미지로 크게 보기 <span class="arrow" aria-hidden="true">→</span></button>
+            <span class="sheet-zoom">Click to enlarge · 크게 보기</span>
+          </div>
+        </div>
+
+        <!-- 05 산전 · 산후 -->
+        <div class="cat-panel" id="cat-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+          <div class="cat-head">
+            <div>
+              <span class="cat-en">Prenatal &amp; Postnatal Care</span>
+              <h3 class="cat-ko">산전 · 산후 케어</h3>
+            </div>
+            <span class="cat-count">4 Programs</span>
+          </div>
+          <p class="cat-note">임신과 출산 전후의 신체 변화와 컨디션을 고려한 맞춤 휴식 관리입니다. 상담을 통해 관리 가능 여부와 부위, 자세를 결정하며 개인의 상태에 따라 관리 범위가 달라질 수 있습니다.</p>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title">산전 케어</h4>
+              <span class="pgroup-sub">Prenatal Care</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Prenatal Relax</span><span class="prog-name">산전 릴렉스</span><span class="prog-meta">40분</span></span>
+                <span class="prog-price">8만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 부위</span>목·어깨·승모근·등</p>
+                <p class="prog-desc">임신 중 자세 변화로 상체의 긴장이 신경 쓰이는 고객을 위한 휴식 중심 관리.</p>
+                <p class="prog-line">임신 주수와 고객이 편안하게 유지할 수 있는 자세를 고려해 진행.</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Prenatal Balance</span><span class="prog-name">산전 밸런스</span><span class="prog-meta">55분</span></span>
+                <span class="prog-price">11만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 부위</span>목·어깨·등 중심 + 팔·다리</p>
+                <p class="prog-desc">상체뿐 아니라 팔과 다리까지 관리받고 싶은 고객을 위한 프로그램.</p>
+                <p class="prog-line">상담 후 관리 가능한 부위와 부위별 시간을 조율.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="pgroup">
+            <div class="pgroup-head">
+              <h4 class="pgroup-title">산후 케어</h4>
+              <span class="pgroup-sub">Postnatal Care</span>
+            </div>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Postnatal Recovery</span><span class="prog-name">산후 리커버리</span><span class="prog-meta">55분</span></span>
+                <span class="prog-price">11만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 부위</span>목·어깨·승모근·등·팔 중심</p>
+                <p class="prog-desc">수유와 육아로 상체의 긴장이 신경 쓰이는 고객을 위한 집중 관리.</p>
+                <p class="prog-line">출산 후 경과 기간과 회복 상태를 고려해 진행.</p>
+              </div>
+            </details>
+            <details class="prog">
+              <summary>
+                <span class="prog-main"><span class="prog-type">Postnatal Total</span><span class="prog-name">산후 토탈</span><span class="prog-meta">85분</span></span>
+                <span class="prog-price">15만원</span>
+              </summary>
+              <div class="prog-body">
+                <p class="prog-line"><span class="lab">관리 부위</span>상체 + 하체 전반</p>
+                <p class="prog-desc">상체와 하체를 함께 관리받고 싶은 고객을 위한 프로그램.</p>
+                <p class="prog-line">고객의 회복 상태와 우선순위에 따라 부위별 관리 시간을 조율.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="cat-foot">
+            <button class="tlink sheet-open" type="button" data-i="4">산전 · 산후 가격표 이미지로 크게 보기 <span class="arrow" aria-hidden="true">→</span></button>
+            <span class="sheet-zoom">Click to enlarge · 크게 보기</span>
+          </div>
+        </div>
+
+        <!-- 06 첫방문 혜택 -->
+        <div class="cat-panel" id="cat-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+          <div class="cat-head">
+            <div>
+              <span class="cat-en">First Visit · Review · Membership</span>
+              <h3 class="cat-ko">첫방문 20% · 리뷰 1만원 · 회원권 안내</h3>
+            </div>
+            <span class="cat-count">First Visit</span>
+          </div>
+
+          <div class="pgroup">
+            <div class="benefit-list">
+              <div class="benefit">
+                <span class="benefit-num" aria-hidden="true">01</span>
+                <div>
+                  <h3>첫방문 20%</h3>
+                  <p>처음 방문하시는 분께 드리는 20% 혜택입니다. 네이버 플레이스의 ‘20% 할인 쿠폰’(첫방문 20% + 리뷰 1만원)으로도 받을 수 있습니다.</p>
+                  <p class="fine">쿠폰 조건 — 총 1회 발급·사용, N예약 시 사용, 발급일 포함 20일 이내 사용, 다른 메뉴와 함께 주문 시에만 사용 가능, 쿠폰 중복 사용 불가.</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <span class="benefit-num" aria-hidden="true">02</span>
+                <div>
+                  <h3>리뷰 1만원 페이백</h3>
+                  <p>첫방문 리뷰를 남겨 주시면 1만원을 페이백해 드립니다. (‘첫방 리뷰이벤트 · 1만원 페이백’)</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <span class="benefit-num" aria-hidden="true">03</span>
+                <div>
+                  <h3>회원권</h3>
+                  <p>정가에서 할인율을 적용한 뒤 차감됩니다. 자세한 비용과 구성은 상담 시 안내드립니다.</p>
+                  <p class="fine">50만원 5% · 100만원 7% · 200만원 12% · 300만원 15% 할인 적용</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="sheet-frame" id="benefitImgBtn" type="button" aria-label="첫방문 20% 혜택 이미지 크게 보기">
+            <img src="./naver-price-6-edited.png" alt="라임스킨 첫방문 20% 혜택 안내" width="1024" height="1024" loading="lazy" />
+          </button>
+          <span class="sheet-zoom">Click to enlarge · 크게 보기</span>
+
+          <div class="infobox">
+            <strong>네이버 예약 쿠폰</strong>
+            <span>네이버 플레이스 ‘쿠폰’ 탭에서 ‘20% 할인 쿠폰’과 ‘알림받기 8,000원 할인 쿠폰’을 내려받을 수 있습니다. 적용 조건은 쿠폰 안내를 확인해 주세요.</span>
+          </div>
+
+          <div class="cat-foot">
+            <a class="tlink" href="https://m.booking.naver.com/booking/13/bizes/861286" target="_blank" rel="noopener">네이버 예약하기 <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="band" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-label">Visitor Reviews</span>
+          <h2 class="sec-title" id="reviews-title">네이버 방문자 후기</h2>
+          <p class="sec-note">네이버 플레이스에 등록된 실제 방문자 후기와 키워드 통계입니다. (2026.12.31 기준)</p>
+        </div>
+
+        <div class="rev-top">
+          <div class="rev-score">
+            <span class="rev-num">4.98</span>
+            <span class="rev-stars" aria-label="별점 5점 만점 중 4.98점">★★★★★</span>
+            <span class="rev-sub">네이버 플레이스 · 리뷰 283건</span>
+          </div>
+          <div>
+            <p class="kw-title">이런 점이 좋았어요 · 223회 · 105명 참여</p>
+            <ul class="kw-list">
+              <li class="kw">맞춤 케어를 잘해줘요 <b>174</b></li>
+              <li class="kw">시술이 꼼꼼해요 <b>167</b></li>
+              <li class="kw">관리 효과가 좋아요 <b>162</b></li>
+              <li class="kw">친절해요 <b>143</b></li>
+              <li class="kw">상담이 자세해요 <b>74</b></li>
+              <li class="kw">분위기가 편안해요 <b>74</b></li>
+              <li class="kw">매장이 청결해요 <b>34</b></li>
+              <li class="kw">과도한 권유가 없어요 <b>28</b></li>
+              <li class="kw">좋은 제품을 사용해요 <b>26</b></li>
+              <li class="kw">관리법을 잘 알려줘요 <b>23</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rev-grid">
+          <article class="rev-card">
+            <p class="rev-quote">“이번주도 다녀왔는데 역시 얼굴 광👍 바디 관리 받았는데 시원하고 아침에 너무 개운해요 ㅎㅎ”</p>
+            <div class="rev-tags"><span>관리 효과가 좋아요</span><span>유지력이 좋아요</span><span>맞춤 케어를 잘해줘요</span><span>시술이 꼼꼼해요</span></div>
+            <div class="rev-meta"><span class="rev-who">did****</span><span>2026.12.30</span><span>14번째 방문</span></div>
+          </article>
+          <article class="rev-card">
+            <p class="rev-quote">“베드가 일단 너무 편해서 좋았어요 ㅎㅎ … 피부관리 테크닉도 좋으시고 꼼꼼하게 해주셔서 더 만족스러웠어요. … 그날 바로 회원권까지 결제했어요”</p>
+            <div class="rev-tags"><span>관리 효과가 좋아요</span><span>시술이 꼼꼼해요</span><span>분위기가 편안해요</span><span>과도한 권유가 없어요</span></div>
+            <div class="rev-meta"><span class="rev-who">Agnes04</span><span>2026.12.16</span><span>1번째 방문</span></div>
+          </article>
+          <article class="rev-card">
+            <p class="rev-quote">“허리가 아파서 불편했는데 꾸준히 부분 바디 관리를 받으면서 많이 좋아졌고, 몸도 한결 가벼워졌어요.”</p>
+            <div class="rev-tags"><span>관리 효과가 좋아요</span><span>맞춤 케어를 잘해줘요</span><span>과도한 권유가 없어요</span></div>
+            <div class="rev-meta"><span class="rev-who">캡틴퓨쳐2323</span><span>2026.12.11</span><span>17번째 방문</span></div>
+          </article>
+          <article class="rev-card">
+            <p class="rev-quote">“올 때마다 힐링하고 갑니다 … 원장님이 새로운 기계도 자주 들이시고 관리도 계속 업데이트 하셔서 좋아요. 원장님 손맛 열정 모두 최고, 강추합니다”</p>
+            <div class="rev-tags"><span>시술이 꼼꼼해요</span><span>분위기가 편안해요</span><span>친절해요</span></div>
+            <div class="rev-meta"><span class="rev-who">익명4813</span><span>2026.12.10</span><span>5번째 방문</span></div>
+          </article>
+          <article class="rev-card">
+            <p class="rev-quote">“먼저 제 피부상태를 체크해주신 후 어떤 관리받을지 추천해주십니다~ … 저는 특히 얼굴 수기 관리가 너무 좋았어요! 효과도 받자마자 보였어요~”</p>
+            <div class="rev-tags"><span>맞춤 케어를 잘해줘요</span><span>관리 효과가 좋아요</span></div>
+            <div class="rev-meta"><span class="rev-who">hye****</span><span>2026.11.28</span><span>1번째 방문</span></div>
+          </article>
+          <article class="rev-card">
+            <p class="rev-quote">“나의 피부점수나 피부성향을 알 수 있어서 신기했어요! 복부와 피부 같이 들어갔는데 데콜테도 꼼꼼하게 해주셔서 너무 좋았습니다!”</p>
+            <div class="rev-tags"><span>관리 효과가 좋아요</span><span>맞춤 케어를 잘해줘요</span><span>매장이 청결해요</span></div>
+            <div class="rev-meta"><span class="rev-who">Ryoga</span><span>2026.12.03</span><span>1번째 방문</span></div>
+          </article>
+        </div>
+
+        <div class="rev-foot">
+          <p>후기는 네이버 플레이스에 등록된 방문자 리뷰를 발췌한 것입니다. 최신 후기는 네이버에서 확인하실 수 있습니다.</p>
+          <a class="tlink tlink--strong" href="https://m.place.naver.com/place/13486436/review/visitor" target="_blank" rel="noopener">네이버 리뷰 더 보기 <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -881,7 +1983,7 @@
       <div class="wrap">
         <div class="sec-head">
           <span class="sec-label">Hours &amp; Visit</span>
-          <h2 class="sec-title" id="visit-title">영업시간 · 오시는 길</h2>
+          <h2 class="sec-title" id="visit-title">영업시간 · 오시는 길 · 매장 안내</h2>
         </div>
         <div class="visit-grid">
           <div class="visit-col">
@@ -899,13 +2001,50 @@
           <div class="visit-col">
             <h3 class="visit-label">Visit</h3>
             <p class="visit-addr">서울특별시 양천구 목동서로 213<br />세신비전프라자 4층 404호</p>
-            <p class="visit-facts">오목교역 도보 8분 · 무료 주차<br />카드 · 네이버페이 · 제로페이</p>
+            <p class="visit-facts">오목교역 2번 출구에서 480m · 무료 주차<br />카드 · 네이버페이 · 제로페이 · 지역화폐</p>
             <a class="visit-tel" href="tel:050713702264">0507-1370-2264</a>
             <div class="visit-links">
               <a class="tlink" href="https://map.naver.com/p/entry/place/13486436" target="_blank" rel="noopener">네이버 지도</a>
               <a class="tlink" href="https://place.map.kakao.com/776236802" target="_blank" rel="noopener">카카오맵</a>
+              <a class="tlink" href="http://pf.kakao.com/_DxexcNxj/friend" target="_blank" rel="noopener">카카오톡 문의</a>
               <a class="tlink tlink--strong" href="https://m.booking.naver.com/booking/13/bizes/861286" target="_blank" rel="noopener">네이버 예약</a>
             </div>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-block">
+            <h3>Directions</h3>
+            <p>지하철 5호선 <strong>오목교역 2번 출구</strong>, 방송회관 방면. 도보로 7단지 후문 쪽과 오목공원 중간, 삼성화재·국민은행 건물 옆 세신비전프라자 4층 404호입니다.</p>
+            <p class="muted">오목교역 2번 출구에서 480m</p>
+          </div>
+          <div class="info-block">
+            <h3>Facilities</h3>
+            <ul>
+              <li>무료 주차</li>
+              <li>남/녀 화장실 구분</li>
+              <li>대기공간</li>
+              <li>반려동물 동반 가능</li>
+              <li>100% 사전 예약제 (한 타임에 한 분씩)</li>
+            </ul>
+          </div>
+          <div class="info-block">
+            <h3>Payment</h3>
+            <ul>
+              <li>카드 · 간편결제</li>
+              <li>네이버페이</li>
+              <li>제로페이</li>
+              <li>지역화폐 (지류형 · 카드형 · 모바일형)</li>
+            </ul>
+          </div>
+          <div class="info-block">
+            <h3>Reservation</h3>
+            <ul>
+              <li>예약 변경·취소는 1일 전까지 가능합니다.</li>
+              <li>당일 예약 취소·노쇼는 예약금이 환불되지 않습니다.</li>
+              <li>예약 시간보다 10분 이상 늦으면 늦은 시간만큼 관리 시간이 차감됩니다.</li>
+              <li>예약 문의 — 010-3205-7451 (문자 · 카카오톡 · 네이톡톡)</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -915,6 +2054,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span class="footer-brand">LIME SKIN — 서울 목동</span>
+      <span>서울 양천구 목동서로 213 세신비전프라자 4층 404호 · 0507-1370-2264</span>
       <span>© 2026 LIME SKIN</span>
     </div>
   </footer>
@@ -953,89 +2093,61 @@
         src: './naver-price-1p.png',
         en: 'Custom Skin Care',
         ko: '피부 타입 & 기기 맞춤 케어',
-        desc: '딥 페이스·데콜테, 장벽·수분, 피부결·탄력, 포어 밸런스, 광채 라인. 그날의 피부 상태에 맞춰 단계와 기기를 조합합니다.',
         alt: '라임스킨 피부 타입 & 기기 맞춤 스킨 케어 프로그램 가격표'
       },
       {
         src: './naver-price-2p.png',
         en: 'Custom Body & Line Care',
         ko: '바디 & 라인 케어',
-        desc: '바디 포커스 8만원 · 바디 듀오 11만원 · 바디 올인원 15만원 · 토탈 바디 19만원. 목·어깨부터 종아리까지 부위별 라인 관리.',
         alt: '라임스킨 바디 & 라인 케어 프로그램 가격표'
       },
       {
         src: './naver-price-3p.png',
         en: 'Teen Relax Care',
         ko: '틴 릴렉스 케어',
-        desc: '성장기 청소년 전용 케어. 성장기 바디 릴랙싱, 성장기 피부 케어, 성장기 토탈 케어.',
         alt: '라임스킨 틴 릴렉스 케어 프로그램 가격표'
       },
       {
         src: './naver-price-4p.png',
         en: 'Wedding Bridal Care',
         ko: '웨딩 브라이덜 케어',
-        desc: '드레스 라인, 코르셋 라인, 풀 패키지. 드레스 스타일과 예식 일정에 맞춰 구성을 선택합니다.',
         alt: '라임스킨 웨딩 브라이덜 케어 프로그램 가격표'
       },
       {
         src: './naver-price-5p.png',
         en: 'Prenatal & Postnatal Care',
         ko: '산전 · 산후 케어',
-        desc: '산전 릴랙스 8만원 · 산전 밸런스 11만원 · 산후 리커버리 11만원 · 산후 토탈 15만원. 임신과 출산 전후의 몸에 맞춘 휴식 관리.',
         alt: '라임스킨 산전·산후 케어 프로그램 가격표'
       },
       {
         src: './naver-price-6-edited.png',
         en: 'First Visit · 20% Benefit',
         ko: '첫방문 20% 혜택',
-        desc: '처음 방문하시는 분께 드리는 20% 혜택입니다. 자세한 적용 조건은 예약·상담 시 안내드립니다.',
         alt: '라임스킨 첫방문 20% 혜택 안내'
       }
     ];
 
     var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-    var panel = document.getElementById('sheetPanel');
-    var sheetImg = document.getElementById('sheetImg');
-    var sheetEn = document.getElementById('sheetEn');
-    var sheetKo = document.getElementById('sheetKo');
-    var sheetDesc = document.getElementById('sheetDesc');
-    var sheetCount = document.getElementById('sheetCount');
-    var sheetOpen = document.getElementById('sheetOpen');
+    var panels = Array.prototype.slice.call(document.querySelectorAll('.cat-panel'));
 
     var current = 0;
 
-    function pad2(n) { return (n < 9 ? '0' : '') + (n + 1); }
-
-    function renderSheet() {
-      var s = SHEETS[current];
+    function selectTab(i) {
+      current = (i + tabs.length) % tabs.length;
       tabs.forEach(function (t, n) {
         var on = n === current;
         t.classList.toggle('is-active', on);
         t.setAttribute('aria-selected', on ? 'true' : 'false');
         t.tabIndex = on ? 0 : -1;
       });
-      panel.setAttribute('aria-labelledby', 'tab-' + current);
-      sheetImg.classList.add('is-loading');
-      sheetImg.src = s.src;
-      sheetImg.alt = s.alt;
-      sheetEn.textContent = s.en;
-      sheetKo.textContent = s.ko;
-      sheetDesc.textContent = s.desc;
-      sheetCount.textContent = pad2(current) + ' / ' + pad2(SHEETS.length - 1);
-      sheetOpen.setAttribute('aria-label', s.ko + ' 가격표 전체 화면으로 크게 보기');
-    }
-
-    sheetImg.addEventListener('load', function () {
-      sheetImg.classList.remove('is-loading');
-    });
-
-    function selectSheet(i) {
-      current = (i + SHEETS.length) % SHEETS.length;
-      renderSheet();
+      panels.forEach(function (p, n) {
+        if (n === current) p.removeAttribute('hidden');
+        else p.setAttribute('hidden', '');
+      });
     }
 
     tabs.forEach(function (t, n) {
-      t.addEventListener('click', function () { selectSheet(n); });
+      t.addEventListener('click', function () { selectTab(n); });
       t.addEventListener('keydown', function (e) {
         var next = null;
         if (e.key === 'ArrowRight') next = (n + 1) % tabs.length;
@@ -1044,7 +2156,7 @@
         else if (e.key === 'End') next = tabs.length - 1;
         if (next === null) return;
         e.preventDefault();
-        selectSheet(next);
+        selectTab(next);
         tabs[next].focus();
       });
     });
@@ -1111,7 +2223,8 @@
       applyZoom(false);
     }
 
-    function openLightbox() {
+    function openLightbox(index) {
+      selectTab(index);
       isOpen = true;
       lastFocus = document.activeElement;
       lb.classList.add('is-open');
@@ -1132,7 +2245,10 @@
       if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
     }
 
-    sheetOpen.addEventListener('click', openLightbox);
+    Array.prototype.slice.call(document.querySelectorAll('.sheet-open')).forEach(function (b) {
+      b.addEventListener('click', function () { openLightbox(parseInt(b.getAttribute('data-i'), 10) || 0); });
+    });
+    document.getElementById('benefitImgBtn').addEventListener('click', function () { openLightbox(5); });
     lbClose.addEventListener('click', closeLightbox);
 
     zoomInBtn.addEventListener('click', function () { setZoom(zi + 1, true); });
@@ -1147,15 +2263,15 @@
       if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); }
       else if (e.key === '+' || e.key === '=') { e.preventDefault(); setZoom(zi + 1, true); }
       else if (e.key === '-') { e.preventDefault(); setZoom(zi - 1, true); }
-      else if (e.key === 'ArrowRight') { e.preventDefault(); selectSheet(current + 1); syncLightbox(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); selectSheet(current - 1); syncLightbox(); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); selectTab(current + 1); syncLightbox(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); selectTab(current - 1); syncLightbox(); }
     });
 
     var resizeTimer = null;
     window.addEventListener('resize', function () {
       if (!isOpen) return;
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(function () { applyZoom(false); }, 120);
+      resizeTimer = setTimeout(function () { applyZoom(false); }, 250);
     });
 
     /* Preload remaining sheets after load */
