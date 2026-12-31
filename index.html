@@ -1040,16 +1040,242 @@
       background: #fbfaf6;
       cursor: zoom-in;
     }
+    .lb-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      padding: 0 0 4px;
+      border: 1px solid var(--hair);
+      border-radius: 50%;
+      background: rgba(242, 239, 231, 0.94);
+      color: var(--ink);
+      font-family: var(--serif-en);
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: 0 2px 12px rgba(35, 42, 33, 0.1);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .lb-arrow:hover { background: var(--paper); color: var(--forest); }
+    .lb-prev { left: clamp(8px, 2vw, 24px); }
+    .lb-next { right: clamp(8px, 2vw, 24px); }
+
+    /* ---------- Look strip (photo interlude) ---------- */
+    .look-strip {
+      border-top: 1px solid var(--hair);
+      padding: clamp(30px, 4.4vw, 60px) 0;
+    }
+    .look-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+      gap: clamp(12px, 2vw, 26px);
+      align-items: end;
+    }
+    .look-grid figure { min-width: 0; }
+    .look-grid img { width: 100%; height: auto; object-fit: cover; }
+    .look-grid .look-a img { aspect-ratio: 4 / 5; }
+    .look-grid .look-b img { aspect-ratio: 4 / 3; }
+    .look-grid figcaption {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--hair);
+    }
+    .look-grid .cap-en { font-size: 16px; }
+    .look-grid .cap-ko { font-size: 11px; }
+
+    /* ---------- Gallery ---------- */
+    .gal-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 22px;
+      margin-bottom: clamp(18px, 2.4vw, 28px);
+      border-bottom: 1px solid var(--hair);
+    }
+    .gal-filter button {
+      appearance: none;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid transparent;
+      margin-bottom: -1px;
+      padding: 10px 2px 12px;
+      font-size: 13.5px;
+      letter-spacing: 0.01em;
+      color: var(--olive);
+      cursor: pointer;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .gal-filter button:hover { color: var(--ink); }
+    .gal-filter button.is-active { color: var(--ink); border-bottom-color: var(--ink); }
+    .gal-filter .gf-n {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 13px;
+      margin-left: 5px;
+      color: var(--olive);
+    }
+    .gal-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(8px, 1.1vw, 14px);
+    }
+    .gal-item {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: var(--paper-2);
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .gal-item.is-hidden { display: none; }
+    .gal-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+    .gal-item:hover img,
+    .gal-item:focus-visible img { transform: scale(1.045); }
+    .gal-cap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 30px 12px 10px;
+      background: linear-gradient(to top, rgba(35, 42, 33, 0.66), rgba(35, 42, 33, 0));
+      color: var(--paper);
+      font-size: 11.5px;
+      line-height: 1.4;
+      letter-spacing: 0.03em;
+      text-align: left;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .gal-item:hover .gal-cap,
+    .gal-item:focus-visible .gal-cap { opacity: 1; }
+    .gal-foot,
+    .clip-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      margin-top: clamp(18px, 2.4vw, 28px);
+      padding-top: 16px;
+      border-top: 1px solid var(--hair);
+      font-size: 12px;
+      color: var(--olive);
+      letter-spacing: 0.02em;
+    }
+
+    /* ---------- Clips ---------- */
+    .clip-rail {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: clamp(10px, 1.4vw, 18px);
+    }
+    .clip-card { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .clip-thumb {
+      position: relative;
+      display: block;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      background: #1d211c;
+    }
+    .clip-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+    .clip-card:hover .clip-thumb img,
+    .clip-card:focus-visible .clip-thumb img { transform: scale(1.04); }
+    .clip-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      transition: transform 0.25s ease;
+    }
+    .clip-play svg { filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.35)); }
+    .clip-card:hover .clip-play,
+    .clip-card:focus-visible .clip-play { transform: scale(1.08); }
+    .clip-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 3px 8px;
+      font-family: var(--serif-en);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      line-height: 1.4;
+      color: var(--paper);
+      background: rgba(35, 42, 33, 0.6);
+    }
+    .clip-title {
+      font-family: var(--serif-ko);
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.5;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      min-height: 3em;
+    }
+    .clip-title a { display: inline-block; }
+    .clip-title a:hover { color: var(--forest); }
+    .clip-sub {
+      flex: 1 1 auto;
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--olive);
+      letter-spacing: 0.01em;
+    }
+    .clip-go {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      color: var(--olive);
+      padding-top: 2px;
+    }
+    .clip-card:hover .clip-go { color: var(--ink); }
 
     /* ---------- Responsive ---------- */
     @media (max-width: 1020px) {
       .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (max-width: 900px) {
       .hero-grid { grid-template-columns: 1fr; align-items: start; }
       .hero-figure { justify-self: start; max-width: 480px; padding-top: 8px; }
       .hero-lede { max-width: 560px; }
       .rev-top { grid-template-columns: 1fr; gap: 22px; }
+      .clip-rail {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        margin-left: calc(var(--pad-x) * -1);
+        margin-right: calc(var(--pad-x) * -1);
+        padding: 0 var(--pad-x) 12px;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .clip-rail::-webkit-scrollbar { display: none; }
+      .clip-card { flex: 0 0 58%; max-width: 260px; scroll-snap-align: start; }
     }
     @media (max-width: 760px) {
       :root { --header-h: 60px; }
@@ -1066,6 +1292,7 @@
         padding-top: 40px;
       }
       .info-grid { grid-template-columns: 1fr; gap: 26px; }
+      .gal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .rev-grid { grid-template-columns: 1fr; }
       .rev-grid .rev-card:nth-child(2) { border-top: 1px solid var(--hair); }
       body { padding-bottom: calc(57px + env(safe-area-inset-bottom)); }
@@ -1126,6 +1353,9 @@
       .cat-count { font-size: 13px; }
       .prog > summary { padding: 13px 0; }
       .prog-body { padding-right: 0; }
+      .look-grid { grid-template-columns: 1fr; gap: 20px; }
+      .gal-cap { font-size: 11px; }
+      .clip-card { flex-basis: 64%; }
       .benefit { grid-template-columns: 34px minmax(0, 1fr); gap: 2px 14px; }
       .sheet-frame { max-width: 100%; }
       .visit-links { gap: 12px 22px; }
@@ -1144,6 +1374,7 @@
       <span class="nav-center" aria-hidden="true">목동</span>
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="#programs">프로그램</a>
+        <a href="#gallery">갤러리</a>
         <a href="#reviews">후기</a>
         <a class="nav-hide-sm" href="#visit">매장 안내</a>
         <a class="nav-book" href="https://m.booking.naver.com/booking/13/bizes/861286" target="_blank" rel="noopener">예약</a>
@@ -1202,6 +1433,26 @@
             <p>예약 시간에 온전히 집중할 수 있도록 100% 사전 예약제로 운영합니다.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- Look strip -->
+    <section class="look-strip" aria-label="라임스킨 공간과 케어">
+      <div class="wrap look-grid">
+        <figure class="look-a">
+          <img src="./assets/gallery/space-lounge.webp" alt="따뜻한 간접조명이 있는 라임스킨 대기 공간" width="825" height="1100" loading="lazy" decoding="async" />
+          <figcaption>
+            <span class="cap-en">The Lounge</span>
+            <span class="cap-ko">라임스킨 공간</span>
+          </figcaption>
+        </figure>
+        <figure class="look-b">
+          <img src="./assets/gallery/care-face-massage.webp" alt="원장이 고객의 얼굴을 1:1로 마사지하는 관리 장면" width="1100" height="841" loading="lazy" decoding="async" />
+          <figcaption>
+            <span class="cap-en">One-to-One Care</span>
+            <span class="cap-ko">원장 직접 관리</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -1906,6 +2157,177 @@
       </div>
     </section>
 
+    <!-- Gallery -->
+    <section class="band" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-label">Space &amp; Care Gallery</span>
+          <h2 class="sec-title" id="gallery-title">라임스킨 공간과 케어 사진</h2>
+          <p class="sec-note">네이버 플레이스에 올라온 라임스킨의 실제 매장·관리 사진입니다. 사진을 누르면 크게 볼 수 있고, 좌우 버튼으로 이어서 볼 수 있습니다. (2026.12.31 기준)</p>
+        </div>
+
+        <div class="gal-filter" role="group" aria-label="사진 분류">
+          <button type="button" class="is-active" data-filter="all" aria-pressed="true">전체<span class="gf-n">19</span></button>
+          <button type="button" data-filter="space" aria-pressed="false">공간·분위기<span class="gf-n">4</span></button>
+          <button type="button" data-filter="care" aria-pressed="false">관리·케어<span class="gf-n">13</span></button>
+          <button type="button" data-filter="equip" aria-pressed="false">장비·제품<span class="gf-n">2</span></button>
+        </div>
+
+        <div class="gal-grid" id="galGrid">
+          <button class="gal-item" type="button" data-cat="space" data-en="Space &amp; Mood" data-ko="건물 외관 · 세신비전프라자 4층" aria-label="크게 보기: 건물 외관 · 세신비전프라자 4층">
+            <img src="./assets/gallery/space-exterior.webp" alt="라임스킨이 입점한 목동 세신비전프라자 건물 외관" width="825" height="1100" loading="lazy" decoding="async" />
+            <span class="gal-cap">건물 외관 · 세신비전프라자 4층</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="space" data-en="Space &amp; Mood" data-ko="햇살 드는 관리실" aria-label="크게 보기: 햇살 드는 관리실">
+            <img src="./assets/gallery/space-sunlit.webp" alt="햇살이 드는 라임스킨 관리실의 트리트먼트 베드" width="880" height="1100" loading="lazy" decoding="async" />
+            <span class="gal-cap">햇살 드는 관리실</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="space" data-en="Space &amp; Mood" data-ko="대기 공간" aria-label="크게 보기: 대기 공간">
+            <img src="./assets/gallery/space-lounge.webp" alt="따뜻한 간접조명이 있는 라임스킨 대기 공간" width="825" height="1100" loading="lazy" decoding="async" />
+            <span class="gal-cap">대기 공간</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="space" data-en="Space &amp; Mood" data-ko="대기 공간과 안내 포스터" aria-label="크게 보기: 대기 공간과 안내 포스터">
+            <img src="./assets/gallery/space-lounge-poster.webp" alt="라임스킨 대기 공간의 벽면 포스터와 테이블" width="825" height="1100" loading="lazy" decoding="async" />
+            <span class="gal-cap">대기 공간과 안내 포스터</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="1:1 얼굴 마사지 케어" aria-label="크게 보기: 1:1 얼굴 마사지 케어">
+            <img src="./assets/gallery/care-face-massage.webp" alt="원장이 고객의 얼굴을 1:1로 마사지하는 관리 장면" width="1100" height="841" loading="lazy" decoding="async" />
+            <span class="gal-cap">1:1 얼굴 마사지 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="데콜테 케어" aria-label="크게 보기: 데콜테 케어">
+            <img src="./assets/gallery/care-decollete.webp" alt="데콜테 부위를 케어하는 라임스킨 관리 장면" width="1100" height="599" loading="lazy" decoding="async" />
+            <span class="gal-cap">데콜테 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="얼굴 집중 케어" aria-label="크게 보기: 얼굴 집중 케어">
+            <img src="./assets/gallery/care-face-glove.webp" alt="글러브를 끼고 고객의 얼굴을 부드럽게 케어하는 장면" width="1100" height="594" loading="lazy" decoding="async" />
+            <span class="gal-cap">얼굴 집중 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="눈가 휴식 케어" aria-label="크게 보기: 눈가 휴식 케어">
+            <img src="./assets/gallery/care-eye-rest.webp" alt="눈 위에 타월을 올리고 편안히 관리를 받고 있는 고객" width="1100" height="621" loading="lazy" decoding="async" />
+            <span class="gal-cap">눈가 휴식 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="진정 모델링 팩" aria-label="크게 보기: 진정 모델링 팩">
+            <img src="./assets/gallery/care-modeling-mask.webp" alt="얼굴에 진정 모델링 팩을 올려주는 관리 장면" width="1100" height="593" loading="lazy" decoding="async" />
+            <span class="gal-cap">진정 모델링 팩</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="피부결 정돈 마사지" aria-label="크게 보기: 피부결 정돈 마사지">
+            <img src="./assets/gallery/care-face-massage-2.webp" alt="얼굴 마사지를 받으며 편안해진 고객" width="1100" height="604" loading="lazy" decoding="async" />
+            <span class="gal-cap">피부결 정돈 마사지</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="팩과 함께하는 목·얼굴 케어" aria-label="크게 보기: 팩과 함께하는 목·얼굴 케어">
+            <img src="./assets/gallery/care-mask-neck.webp" alt="팩을 올린 채 얼굴과 목을 함께 케어하는 장면" width="1100" height="606" loading="lazy" decoding="async" />
+            <span class="gal-cap">팩과 함께하는 목·얼굴 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="팩 마무리 케어" aria-label="크게 보기: 팩 마무리 케어">
+            <img src="./assets/gallery/care-mask-close.webp" alt="얼굴에 팩이 올라간 상태로 마무리 케어를 받는 고객" width="1100" height="602" loading="lazy" decoding="async" />
+            <span class="gal-cap">팩 마무리 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="기기 집중 케어" aria-label="크게 보기: 기기 집중 케어">
+            <img src="./assets/gallery/care-device.webp" alt="관리 기기를 이용해 얼굴에 집중 케어를 하는 장면" width="1100" height="589" loading="lazy" decoding="async" />
+            <span class="gal-cap">기기 집중 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="꼼꼼한 얼굴 케어" aria-label="크게 보기: 꼼꼼한 얼굴 케어">
+            <img src="./assets/gallery/care-glove-care.webp" alt="글러브를 끼고 고객의 얼굴을 꼼꼼하게 케어하는 장면" width="1100" height="618" loading="lazy" decoding="async" />
+            <span class="gal-cap">꼼꼼한 얼굴 케어</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="팩 위 마무리 마사지" aria-label="크게 보기: 팩 위 마무리 마사지">
+            <img src="./assets/gallery/care-mask-hands.webp" alt="팩을 올린 얼굴을 부드럽게 눌러주는 마무리 케어" width="1100" height="601" loading="lazy" decoding="async" />
+            <span class="gal-cap">팩 위 마무리 마사지</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="트리트먼트 베드 1:1 관리" aria-label="크게 보기: 트리트먼트 베드 1:1 관리">
+            <img src="./assets/gallery/care-bed-session.webp" alt="트리트먼트 베드에서 진행 중인 1:1 관리 장면" width="1100" height="826" loading="lazy" decoding="async" />
+            <span class="gal-cap">트리트먼트 베드 1:1 관리</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="care" data-en="Care Scene" data-ko="진정 팩 마무리" aria-label="크게 보기: 진정 팩 마무리">
+            <img src="./assets/gallery/care-mask-finish.webp" alt="진정 팩을 올린 고객의 얼굴을 마무리하는 케어" width="1100" height="599" loading="lazy" decoding="async" />
+            <span class="gal-cap">진정 팩 마무리</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="equip" data-en="Equipment &amp; Products" data-ko="피부 진단기" aria-label="크게 보기: 피부 진단기">
+            <img src="./assets/gallery/equip-skin-analyzer.webp" alt="피부 상태를 측정하는 라임스킨의 피부 진단기와 모니터" width="1100" height="825" loading="lazy" decoding="async" />
+            <span class="gal-cap">피부 진단기</span>
+          </button>
+          <button class="gal-item" type="button" data-cat="equip" data-en="Equipment &amp; Products" data-ko="관리 제품 진열" aria-label="크게 보기: 관리 제품 진열">
+            <img src="./assets/gallery/equip-products.webp" alt="라임스킨에서 사용하는 관리 제품이 진열된 선반" width="1100" height="825" loading="lazy" decoding="async" />
+            <span class="gal-cap">관리 제품 진열</span>
+          </button>
+        </div>
+
+        <div class="gal-foot">
+          <span>사진 출처 — 네이버 플레이스 라임스킨 업체 사진 (2026.12.31 기준)</span>
+          <a class="tlink" href="https://m.place.naver.com/place/13486436/photo" target="_blank" rel="noopener">네이버 플레이스 사진 더 보기 <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clips -->
+    <section class="band" id="clips" aria-labelledby="clips-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-label">Lime Skin Clips</span>
+          <h2 class="sec-title" id="clips-title">짧게 보는 라임스킨 — 클립 영상</h2>
+          <p class="sec-note">네이버 플레이스에 올라온 라임스킨 클립(세로형 숏폼)입니다. 카드를 누르면 네이버 클립 페이지가 새 창에서 열려 영상이 재생됩니다. (2026.12.31 기준)</p>
+        </div>
+
+        <div class="clip-rail">
+          <article class="clip-card">
+            <a class="clip-thumb" href="https://m.naver.com/shorts?mediaId=86091368C085AB44E4F424ED6429AA60A2CF&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=dlrndkskzz&amp;docNo=11782418" target="_blank" rel="noopener" aria-label="네이버 클립에서 보기: 리베룩 앰플, 단순한 화장품이 아닙니다 (새 창)">
+              <img src="./assets/clips/clip-rejuran.webp" alt="리베룩 앰플 관리 전후를 담은 네이버 클립 썸네일" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="clip-badge" aria-hidden="true">CLIP</span>
+              <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 64 64" width="54" height="54" role="presentation"><circle cx="32" cy="32" r="31" fill="rgba(242,239,231,0.92)"/><path d="M26.5 20.5 45.5 32 26.5 43.5Z" fill="#232a21"/></svg></span>
+            </a>
+            <h3 class="clip-title"><a href="https://m.naver.com/shorts?mediaId=86091368C085AB44E4F424ED6429AA60A2CF&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=dlrndkskzz&amp;docNo=11782418" target="_blank" rel="noopener">리베룩 앰플, 단순한 화장품이 아닙니다</a></h3>
+            <p class="clip-sub">KGMP 인증 연구소 테스트 · 리베룩 관리 전후</p>
+            <span class="clip-go" aria-hidden="true">네이버 클립에서 보기 ↗</span>
+          </article>
+          <article class="clip-card">
+            <a class="clip-thumb" href="https://m.naver.com/shorts?mediaId=67D37ACF1D9AFDD10485A1F9C4B3F1CB3996&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=8643827" target="_blank" rel="noopener" aria-label="네이버 클립에서 보기: 여드름, 손으로 짜지 마세요 (새 창)">
+              <img src="./assets/clips/clip-acne-tip.webp" alt="여드름을 손으로 짜지 말라는 피부 상담 팁 클립 썸네일" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="clip-badge" aria-hidden="true">CLIP</span>
+              <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 64 64" width="54" height="54" role="presentation"><circle cx="32" cy="32" r="31" fill="rgba(242,239,231,0.92)"/><path d="M26.5 20.5 45.5 32 26.5 43.5Z" fill="#232a21"/></svg></span>
+            </a>
+            <h3 class="clip-title"><a href="https://m.naver.com/shorts?mediaId=67D37ACF1D9AFDD10485A1F9C4B3F1CB3996&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=8643827" target="_blank" rel="noopener">여드름, 손으로 짜지 마세요</a></h3>
+            <p class="clip-sub">2차 감염과 흉터를 막는 피부 상담 tip</p>
+            <span class="clip-go" aria-hidden="true">네이버 클립에서 보기 ↗</span>
+          </article>
+          <article class="clip-card">
+            <a class="clip-thumb" href="https://m.naver.com/shorts?mediaId=1F9B2B6FCBE0A2CD493EACB9DC3074B7360C&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=8130897" target="_blank" rel="noopener" aria-label="네이버 클립에서 보기: 여드름 관리 현장 (새 창)">
+              <img src="./assets/clips/clip-acne-care.webp" alt="여드름 압출 관리 현장을 담은 네이버 클립 썸네일" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="clip-badge" aria-hidden="true">CLIP</span>
+              <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 64 64" width="54" height="54" role="presentation"><circle cx="32" cy="32" r="31" fill="rgba(242,239,231,0.92)"/><path d="M26.5 20.5 45.5 32 26.5 43.5Z" fill="#232a21"/></svg></span>
+            </a>
+            <h3 class="clip-title"><a href="https://m.naver.com/shorts?mediaId=1F9B2B6FCBE0A2CD493EACB9DC3074B7360C&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=8130897" target="_blank" rel="noopener">여드름 관리 현장</a></h3>
+            <p class="clip-sub">#목동피부관리 #오목교피부관리 #여드름</p>
+            <span class="clip-go" aria-hidden="true">네이버 클립에서 보기 ↗</span>
+          </article>
+          <article class="clip-card">
+            <a class="clip-thumb" href="https://m.naver.com/shorts?mediaId=2759894A48ED0F6AF196B9F35E9BB7398AFC&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=6240753" target="_blank" rel="noopener" aria-label="네이버 클립에서 보기: VVS 무결점 관리 (새 창)">
+              <img src="./assets/clips/clip-vvs-care.webp" alt="VVS 무결점 관리 전후를 담은 네이버 클립 썸네일" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="clip-badge" aria-hidden="true">CLIP</span>
+              <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 64 64" width="54" height="54" role="presentation"><circle cx="32" cy="32" r="31" fill="rgba(242,239,231,0.92)"/><path d="M26.5 20.5 45.5 32 26.5 43.5Z" fill="#232a21"/></svg></span>
+            </a>
+            <h3 class="clip-title"><a href="https://m.naver.com/shorts?mediaId=2759894A48ED0F6AF196B9F35E9BB7398AFC&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=6240753" target="_blank" rel="noopener">VVS 무결점 관리</a></h3>
+            <p class="clip-sub">5가지 복합산으로 톤·결·광 밸런스 케어</p>
+            <span class="clip-go" aria-hidden="true">네이버 클립에서 보기 ↗</span>
+          </article>
+          <article class="clip-card">
+            <a class="clip-thumb" href="https://m.naver.com/shorts?mediaId=57B05EEABCEC7D18C00F57488550682387A9&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=6240581" target="_blank" rel="noopener" aria-label="네이버 클립에서 보기: 톤결광 트리트먼트 (새 창)">
+              <img src="./assets/clips/clip-vvs-glow.webp" alt="톤결광 VVS 트리트먼트를 담은 네이버 클립 썸네일" width="540" height="960" loading="lazy" decoding="async" />
+              <span class="clip-badge" aria-hidden="true">CLIP</span>
+              <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 64 64" width="54" height="54" role="presentation"><circle cx="32" cy="32" r="31" fill="rgba(242,239,231,0.92)"/><path d="M26.5 20.5 45.5 32 26.5 43.5Z" fill="#232a21"/></svg></span>
+            </a>
+            <h3 class="clip-title"><a href="https://m.naver.com/shorts?mediaId=57B05EEABCEC7D18C00F57488550682387A9&amp;serviceType=MOMENT&amp;mediaType=VOD&amp;blogId=2929rg&amp;docNo=6240581" target="_blank" rel="noopener">톤결광 트리트먼트</a></h3>
+            <p class="clip-sub">무결점 피부를 위한 VVS 프로그램</p>
+            <span class="clip-go" aria-hidden="true">네이버 클립에서 보기 ↗</span>
+          </article>
+        </div>
+
+        <div class="clip-foot">
+          <span>영상 출처 — 네이버 플레이스 라임스킨 클립 (재생은 네이버 클립 새 창에서)</span>
+          <a class="tlink" href="https://m.place.naver.com/place/13486436/photo?filterType=%ED%81%B4%EB%A6%BD" target="_blank" rel="noopener">네이버 클립 전체 보기 <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
     <!-- Reviews -->
     <section class="band" id="reviews" aria-labelledby="reviews-title">
       <div class="wrap">
@@ -2082,6 +2504,8 @@
     <div class="lb-stage" id="lbStage">
       <img id="lbImg" src="./naver-price-1p.png" alt="라임스킨 피부 타입 &amp; 기기 맞춤 스킨 케어 프로그램 가격표" />
     </div>
+    <button class="lb-arrow lb-prev" id="lbPrev" type="button" aria-label="이전 사진">‹</button>
+    <button class="lb-arrow lb-next" id="lbNext" type="button" aria-label="다음 사진">›</button>
   </div>
 
   <script>
@@ -2213,6 +2637,13 @@
       applyZoom(keepCenter);
     }
 
+    var lbMode = 'sheets';
+    var galBtns = Array.prototype.slice.call(document.querySelectorAll('.gal-item'));
+    var galList = [];
+    var galIndex = 0;
+    var lbPrev = document.getElementById('lbPrev');
+    var lbNext = document.getElementById('lbNext');
+
     function syncLightbox() {
       var s = SHEETS[current];
       lbImg.src = s.src;
@@ -2223,16 +2654,67 @@
       applyZoom(false);
     }
 
-    function openLightbox(index) {
-      selectTab(index);
+    function showLightbox() {
       isOpen = true;
       lastFocus = document.activeElement;
       lb.classList.add('is-open');
       lb.setAttribute('aria-hidden', 'false');
       document.documentElement.style.overflow = 'hidden';
       document.body.style.overflow = 'hidden';
-      syncLightbox();
       lbClose.focus();
+    }
+
+    function openLightbox(index) {
+      lbMode = 'sheets';
+      selectTab(index);
+      showLightbox();
+      syncLightbox();
+    }
+
+    function galleryEntry(btn) {
+      var im = btn.querySelector('img');
+      return {
+        src: im.getAttribute('src'),
+        alt: im.getAttribute('alt') || '',
+        en: btn.getAttribute('data-en') || '',
+        ko: btn.getAttribute('data-ko') || ''
+      };
+    }
+
+    function visibleGallery() {
+      return galBtns.filter(function (b) { return !b.classList.contains('is-hidden'); });
+    }
+
+    function syncGallery() {
+      if (!galList.length) return;
+      var s = galList[galIndex];
+      lbImg.src = s.src;
+      lbImg.alt = s.alt;
+      lbTitle.textContent = s.en;
+      lbKo.textContent = (galIndex + 1) + ' / ' + galList.length + ' · ' + s.ko;
+      zi = 0;
+      applyZoom(false);
+    }
+
+    function openGallery(btn) {
+      var vis = visibleGallery();
+      galList = vis.map(galleryEntry);
+      galIndex = vis.indexOf(btn);
+      if (galIndex < 0) galIndex = 0;
+      lbMode = 'gallery';
+      showLightbox();
+      syncGallery();
+    }
+
+    function stepLightbox(delta) {
+      if (lbMode === 'gallery') {
+        if (!galList.length) return;
+        galIndex = (galIndex + delta + galList.length) % galList.length;
+        syncGallery();
+      } else {
+        selectTab(current + delta);
+        syncLightbox();
+      }
     }
 
     function closeLightbox() {
@@ -2250,6 +2732,28 @@
     });
     document.getElementById('benefitImgBtn').addEventListener('click', function () { openLightbox(5); });
     lbClose.addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', function () { stepLightbox(-1); });
+    lbNext.addEventListener('click', function () { stepLightbox(1); });
+
+    galBtns.forEach(function (b) {
+      b.addEventListener('click', function () { openGallery(b); });
+    });
+
+    var gfBtns = Array.prototype.slice.call(document.querySelectorAll('.gal-filter button'));
+    gfBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.getAttribute('data-filter');
+        gfBtns.forEach(function (o) {
+          var on = o === b;
+          o.classList.toggle('is-active', on);
+          o.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        galBtns.forEach(function (g) {
+          var show = f === 'all' || g.getAttribute('data-cat') === f;
+          g.classList.toggle('is-hidden', !show);
+        });
+      });
+    });
 
     zoomInBtn.addEventListener('click', function () { setZoom(zi + 1, true); });
     zoomOutBtn.addEventListener('click', function () { setZoom(zi - 1, true); });
@@ -2263,8 +2767,8 @@
       if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); }
       else if (e.key === '+' || e.key === '=') { e.preventDefault(); setZoom(zi + 1, true); }
       else if (e.key === '-') { e.preventDefault(); setZoom(zi - 1, true); }
-      else if (e.key === 'ArrowRight') { e.preventDefault(); selectTab(current + 1); syncLightbox(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); selectTab(current - 1); syncLightbox(); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); stepLightbox(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); stepLightbox(-1); }
     });
 
     var resizeTimer = null;
